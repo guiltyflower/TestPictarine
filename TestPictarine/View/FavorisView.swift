@@ -4,7 +4,6 @@
 //
 //  Created by Giovanni Fioretto on 08/08/25.
 //
-
 import SwiftUI
 
 struct FavorisView: View {
@@ -13,7 +12,6 @@ struct FavorisView: View {
 
     var body: some View {
         NavigationView {
-            //message aucun favori
             if viewModel.favoriteFilms.isEmpty {
                 VStack(spacing: 12) {
                     Text("Aucun favori.")
@@ -21,6 +19,7 @@ struct FavorisView: View {
                         .foregroundColor(.gray)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color(.systemGroupedBackground))
             } else {
                 List {
                     ForEach($viewModel.films.indices, id: \.self) { index in

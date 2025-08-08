@@ -10,7 +10,7 @@ import SwiftUI
 struct PopulairesView: View {
     
     @ObservedObject var viewModel: FilmViewModel
-    
+
     var body: some View {
         NavigationView {
             List {
@@ -26,6 +26,7 @@ struct PopulairesView: View {
                                     .foregroundColor(film.isFavorite ? .red : .gray)
                             }
                             .buttonStyle(PlainButtonStyle())
+                            .accessibilityLabel(film.isFavorite ? "Retirer des favoris" : "Ajouter aux favoris")
                         }
                     }
                 }

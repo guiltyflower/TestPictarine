@@ -9,6 +9,7 @@ import SwiftUI
 
 
 struct ContentView: View {
+    
     @StateObject private var viewModel = FilmViewModel()
     
     var body: some View {
